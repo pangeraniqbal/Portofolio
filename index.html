@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+
+  <body>
+    <div id="overlay-layer"></div>
+
+    <header class="header">
+      <div class="logo-container">
+        <img src="Gambar/logoputih.png" alt="logo" width="32px" />
+        <span class="logo-name">Punctual</span>
+      </div>
+
+      <div class="nav-container">
+        <nav class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+        </nav>
+
+        <button id="btn-contact" class="btn-aligned btn-contact">
+          Contact Me
+        </button>
+      </div>
+    </header>
+
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-menu">
+        <a
+          href="https://wa.me/6281959707303"
+          target="_blank"
+          class="btn-aligned btn-sidebar"
+        >
+          Lets Work
+        </a>
+
+        <div>
+          <button onclick="toggleSosmed()" class="btn-aligned btn-sidebar">
+            Sosial Media
+          </button>
+
+          <div id="sosmed-list" class="sosmed-dropdown hidden fade-in">
+            <a
+              href="https://www.instagram.com/pngrnbl/?hl=id"
+              target="_blank"
+              class="icon-wrapper bg-ig"
+            >
+              <div class="icon-inner">
+                <i class="fab fa-instagram"></i>
+              </div>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/pangeraniqbal"
+              target="_blank"
+              class="icon-wrapper bg-lk"
+            >
+              <div class="icon-inner">
+                <i class="fab fa-linkedin"></i>
+              </div>
+            </a>
+            <a
+              href="https://www.tiktok.com/@p4ytowin"
+              target="_blank"
+              class="icon-wrapper bg-tik"
+            >
+              <div class="icon-inner">
+                <i class="fab fa-tiktok"></i>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main id="main-content">
+      <section id="home" class="section-home">
+        <div class="glow-bg"></div>
+        <div class="glow-bg-2"></div>
+
+        <div class="home-container">
+          <img src="Gambar/gambar1.jpeg" alt="Profil" class="profile-pic" />
+
+          <div class="home-text">
+            <p class="greeting">Hi, I'm</p>
+            <h1 class="name-title">Pangeran Iqbal Rizki Suharto</h1>
+            <p class="role-subtitle">Informatics Engineering Student</p>
+
+            <div class="btn-group">
+              <a href="#about" class="btn-start">Start</a>
+              <button onclick="toggleSidebar()" class="btn-outline">
+                Contact Me
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section-about">
+        <div class="glow-bg-3"></div>
+        <div class="about-container">
+          <div class="about-text">
+            <h2>Who Am I</h2>
+            <p class="about-desc">
+              Halo! Saya Pangeran Iqbal Rizki Suharto, mahasiswa Teknik
+              Informatika di Universitas Sriwijaya yang memiliki semangat besar
+              untuk berkembang di dunia teknologi dan pemrograman. Sejak sebelum
+              kuliah, saya sudah mulai mempelajari berbagai bahasa pemrograman
+              secara otodidak dan aktif mengembangkan kemampuan di bidang
+              pengembangan web, data, dan editing multimedia. Tujuan saya jelas:
+              menjadi programmer yang ahli di berbagai bidang, terutama Data
+              Science dan Web Developer.
+            </p>
+
+            <div class="personal-info">
+              <h3>Personal Info</h3>
+              <div class="info-tags">
+                <span class="tag-date">13 - 03 - 2008</span>
+                <span class="tag-loc">Palembang, Indonesia</span>
+              </div>
+            </div>
+          </div>
+
+          <img src="Gambar/gambar2.jpeg" alt="logo" class="about-pic" />
+        </div>
+
+        <div class="footer-copyright">© 2025, Pangeran Iqbal Rizki Suharto</div>
+      </section>
+    </main>
+
+    <script src="JS/script.js"></script>
+  </body>
+</html>
